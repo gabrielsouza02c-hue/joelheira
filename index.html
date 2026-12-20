@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joelheira Ortopédica — receba em casa e pague só na entrega</title>
+<meta name="description" content="Joelheira ortopédica com apoio e compressão. Tamanho único, entrega agendada e pagamento só quando receber.">
+<meta name="theme-color" content="#0b1220">
+<style>
+:root{
+  --bg:#0b1220;--bg2:#111a2e;--card:#16213a;--linha:#243256;
+  --tx:#f2f5fb;--mut:#a9b6d3;
+  --neon:#27e08a;--neon2:#12b76a;--ouro:#ffd23f;--branco:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5;padding-bottom:92px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:540px;margin:0 auto;padding:0 18px}
+
+/* faixa topo */
+.topo{background:linear-gradient(90deg,var(--neon2),var(--neon));color:#032816;text-align:center;font-weight:800;font-size:13px;letter-spacing:.3px;padding:9px 12px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:30px 0 10px;background:
+  radial-gradient(520px 340px at 85% 8%,rgba(39,224,138,.22),transparent 70%),
+  radial-gradient(420px 300px at 0% 40%,rgba(80,120,255,.18),transparent 70%),var(--bg)}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(39,224,138,.14);border:1px solid rgba(39,224,138,.45);color:var(--neon);font-weight:700;font-size:13px;padding:7px 13px;border-radius:999px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--neon);box-shadow:0 0 0 0 rgba(39,224,138,.7);animation:pulso 1.8s infinite}
+@keyframes pulso{70%{box-shadow:0 0 0 9px rgba(39,224,138,0)}100%{box-shadow:0 0 0 0 rgba(39,224,138,0)}}
+h1{font-size:34px;line-height:1.08;font-weight:900;letter-spacing:-.8px;margin:16px 0 12px}
+h1 em{font-style:normal;color:var(--neon)}
+.sub{color:var(--mut);font-size:17px}
+.sub b{color:var(--tx)}
+
+.palco{position:relative;margin:22px auto 8px;width:100%;max-width:380px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.palco:before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(39,224,138,.35),rgba(39,224,138,0) 68%);filter:blur(6px)}
+.palco svg,.palco img{position:relative;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55));animation:flutua 5s ease-in-out infinite}
+@keyframes flutua{50%{transform:translateY(-8px)}}
+.selo-ilu{position:absolute;bottom:2%;right:4%;font-size:10px;color:var(--mut);opacity:.8;z-index:2}
+
+.badges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 6px}
+.badge{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:12px 6px;text-align:center;font-size:12px;font-weight:700;color:var(--tx)}
+.badge span{display:block;font-size:22px;margin-bottom:2px}
+
+/* botões */
+.btn{display:block;width:100%;text-align:center;text-decoration:none;font-weight:900;font-size:18px;letter-spacing:.2px;padding:18px 16px;border-radius:14px;border:0;cursor:pointer;color:#032816;background:linear-gradient(180deg,var(--neon),var(--neon2));box-shadow:0 10px 26px rgba(39,224,138,.35),inset 0 -3px 0 rgba(0,0,0,.18);position:relative;overflow:hidden}
+.btn:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:brilho 3.2s infinite}
+@keyframes brilho{0%,60%{left:-60%}100%{left:130%}}
+.btn:active{transform:translateY(1px)}
+.btn small{display:block;font-size:12px;font-weight:700;opacity:.8;margin-top:2px}
+.btn.sec{background:transparent;color:var(--neon);border:2px solid var(--neon);box-shadow:none}
+.btn.sec:after{display:none}
+
+/* seções */
+section{padding:30px 0 6px}
+h2{font-size:26px;line-height:1.15;font-weight:900;letter-spacing:-.4px;margin-bottom:6px}
+h2 em{font-style:normal;color:var(--neon)}
+.lead{color:var(--mut);margin-bottom:16px}
+
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.item{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:16px 14px}
+.item b{display:block;font-size:15px;margin:6px 0 2px}
+.item p{font-size:13px;color:var(--mut)}
+.ico{font-size:26px}
+
+/* ofertas */
+.ofertas{display:grid;gap:18px;margin-top:20px}
+.oferta{position:relative;background:var(--card);border:2px solid var(--linha);border-radius:20px;padding:22px 18px 18px}
+.oferta.top{border-color:var(--neon);background:linear-gradient(180deg,#183052,var(--card));box-shadow:0 0 0 4px rgba(39,224,138,.12),0 16px 40px rgba(0,0,0,.4)}
+.fita{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--ouro);color:#3b2a00;font-weight:900;font-size:12px;letter-spacing:.6px;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.oferta h3{font-size:19px;text-align:center}
+.qtd{display:flex;justify-content:center;gap:6px;margin:10px 0 4px;font-size:30px}
+.preco{text-align:center;font-size:44px;font-weight:900;letter-spacing:-1.5px;line-height:1}
+.preco sup{font-size:20px;vertical-align:top;position:relative;top:6px;margin-right:2px}
+.cada{text-align:center;color:var(--neon);font-weight:800;margin:6px 0 14px}
+.lista{list-style:none;margin:0 0 16px}
+.lista li{padding:5px 0 5px 28px;position:relative;font-size:14.5px;color:#dbe4f7}
+.lista li:before{content:"✓";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:rgba(39,224,138,.18);color:var(--neon);font-weight:900;font-size:12px;display:flex;align-items:center;justify-content:center}
+
+/* como funciona */
+.passos{display:grid;gap:12px;margin-top:14px}
+.passo{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:14px}
+.num{flex:0 0 38px;height:38px;border-radius:12px;background:linear-gradient(180deg,var(--neon),var(--neon2));color:#032816;font-weight:900;font-size:19px;display:flex;align-items:center;justify-content:center}
+.passo b{display:block}
+.passo p{font-size:13.5px;color:var(--mut)}
+
+/* medidas */
+.medidas{background:var(--bg2);border:1px dashed var(--linha);border-radius:18px;padding:18px;margin-top:14px}
+.medidas table{width:100%;border-collapse:collapse;font-size:14.5px}
+.medidas td{padding:9px 0;border-bottom:1px solid var(--linha)}
+.medidas tr:last-child td{border:0}
+.medidas td:last-child{text-align:right;font-weight:800;color:var(--neon)}
+
+/* faq */
+details{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:14px 16px;margin:8px 0}
+summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--neon);font-size:22px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--mut);font-size:14.5px;margin-top:10px}
+
+.final{margin:30px 0 0;padding:26px 18px;text-align:center;background:linear-gradient(180deg,#143a30,#0d2a22);border:1px solid rgba(39,224,138,.4);border-radius:22px}
+.final h2{font-size:24px}
+.final p{color:#bfe9d4;margin:6px 0 16px}
+
+footer{font-size:11.5px;color:#7d8bad;text-align:center;padding:26px 6px 10px}
+
+/* barra fixa */
+.fixo{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,18,32,.94);backdrop-filter:blur(8px);border-top:1px solid var(--linha)}
+.fixo .btn{max-width:512px;margin:0 auto;padding:15px 12px;font-size:17px}
+</style>
+
+<!-- Meta Pixel: troque SEU_PIXEL_ID pelo mesmo ID cadastrado na Logzz (Produtos > Pixels) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+var PIXEL_ID='SEU_PIXEL_ID';
+if(PIXEL_ID!=='SEU_PIXEL_ID'){fbq('init',PIXEL_ID);fbq('track','PageView');}
+</script>
+</head>
+<body>
+
+<div class="topo">🚚 PAGUE SÓ QUANDO RECEBER · ENTREGA AGENDADA NA SUA CIDADE</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="pill"><i></i> Pagamento na entrega</span>
+    <h1>Apoio e compressão para o seu joelho, <em>no treino e no dia a dia</em></h1>
+    <p class="sub">Você pede, escolhe o dia, <b>confere o produto</b> e só então paga. Sem pagar nada antes.</p>
+
+    <div class="palco" id="palco">
+      <!-- ilustração (troca pela foto real se existir joelheira.jpg ao lado deste arquivo) -->
+      <svg id="ilu" viewBox="0 0 400 400" role="img" aria-label="Joelheira ortopédica (ilustração)">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a475e"/><stop offset="1" stop-color="#151c2b"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27e08a"/><stop offset="1" stop-color="#0f9d5c"/></linearGradient>
+          <pattern id="tr" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="8" height="8" fill="none"/><path d="M0 4h8" stroke="rgba(255,255,255,.07)" stroke-width="2"/></pattern>
+        </defs>
+        <path d="M118 40h164c10 0 16 8 14 18l-14 92c-2 14 2 28 8 42l16 70c3 13-2 24-14 28l-26 8H132l-26-8c-12-4-17-15-14-28l16-70c6-14 10-28 8-42L104 58c-2-10 4-18 14-18z" fill="url(#g1)" stroke="#0c121e" stroke-width="3"/>
+        <path d="M118 40h164c10 0 16 8 14 18l-14 92c-2 14 2 28 8 42l16 70c3 13-2 24-14 28l-26 8H132l-26-8c-12-4-17-15-14-28l16-70c6-14 10-28 8-42L104 58c-2-10 4-18 14-18z" fill="url(#tr)"/>
+        <!-- abertura da patela -->
+        <ellipse cx="200" cy="170" rx="46" ry="52" fill="#0b1220" stroke="#27e08a" stroke-width="5"/>
+        <ellipse cx="200" cy="170" rx="30" ry="36" fill="none" stroke="rgba(39,224,138,.35)" stroke-width="2"/>
+        <!-- hastes laterais -->
+        <path d="M148 96c-14 28-18 52-14 84s12 52 18 70" fill="none" stroke="#6d7b96" stroke-width="7" stroke-linecap="round"/>
+        <path d="M252 96c14 28 18 52 14 84s-12 52-18 70" fill="none" stroke="#6d7b96" stroke-width="7" stroke-linecap="round"/>
+        <!-- tiras -->
+        <rect x="96" y="92" width="208" height="26" rx="8" fill="url(#g2)"/>
+        <rect x="96" y="262" width="208" height="26" rx="8" fill="url(#g2)"/>
+        <g stroke="rgba(3,40,22,.45)" stroke-width="3" stroke-linecap="round"><path d="M270 98v14M280 98v14M290 98v14M270 268v14M280 268v14M290 268v14"/></g>
+        <text x="200" y="330" text-anchor="middle" font-family="Arial Black,Arial" font-size="15" fill="#27e08a" letter-spacing="3">ORTOPÉDICA</text>
+      </svg>
+      <span class="selo-ilu">imagem ilustrativa</span>
+    </div>
+
+    <a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">QUERO O KIT COM 2<small>Pague só quando receber</small></a>
+
+    <div class="badges">
+      <div class="badge"><span>💵</span>Pague na entrega</div>
+      <div class="badge"><span>📅</span>Você escolhe o dia</div>
+      <div class="badge"><span>📏</span>Tamanho único</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>Feita para quem <em>não para</em></h2>
+    <p class="lead">Mais firmeza e conforto para os movimentos do dia.</p>
+    <div class="grade">
+      <div class="item"><span class="ico">🏃</span><b>Treino e esporte</b><p>Corrida, academia, futebol e caminhada.</p></div>
+      <div class="item"><span class="ico">🧍</span><b>Dia todo em pé</b><p>Trabalho, escada, obra, cozinha.</p></div>
+      <div class="item"><span class="ico">🤝</span><b>Apoio e compressão</b><p>Ajuste firme com tiras de velcro.</p></div>
+      <div class="item"><span class="ico">👟</span><b>Uso diário</b><p>Leve e fácil de colocar e tirar.</p></div>
+    </div>
+  </section>
+
+  <section id="kits">
+    <h2>Escolha o seu <em>kit</em></h2>
+    <p class="lead">Quanto mais unidades, menor o preço de cada uma.</p>
+
+    <div class="ofertas">
+      <div class="oferta top">
+        <span class="fita">⭐ MAIS PEDIDO</span>
+        <h3>Kit com 2 joelheiras</h3>
+        <div class="qtd">🦵🦵</div>
+        <div class="preco"><sup>R$</sup>129<small style="font-size:22px">,90</small></div>
+        <div class="cada">Sai R$ 64,95 cada</div>
+        <ul class="lista">
+          <li>Pague só quando receber</li>
+          <li>Entrega agendada no dia que você escolher</li>
+          <li>Uma para cada joelho ou para dividir</li>
+        </ul>
+        <a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">PEDIR O KIT COM 2<small>Pague só na entrega</small></a>
+      </div>
+
+      <div class="oferta">
+        <span class="fita" style="background:#8fb4ff;color:#0a1f4d">💪 MELHOR PREÇO POR UNIDADE</span>
+        <h3>Kit com 4 joelheiras</h3>
+        <div class="qtd">🦵🦵🦵🦵</div>
+        <div class="preco"><sup>R$</sup>239<small style="font-size:22px">,90</small></div>
+        <div class="cada">Sai R$ 59,98 cada</div>
+        <ul class="lista">
+          <li>Ideal para a família ou para o casal que treina</li>
+          <li>Pague só quando receber</li>
+          <li>Entrega agendada</li>
+        </ul>
+        <a class="btn cta sec" data-oferta="4" href="https://entrega.logzz.com.br/pay/memn82nm2/joelheira-orto-04-unidades">PEDIR O KIT COM 4</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Como <em>funciona</em></h2>
+    <div class="passos">
+      <div class="passo"><div class="num">1</div><div><b>Escolha o kit</b><p>Preencha nome, endereço e telefone. Leva 1 minuto.</p></div></div>
+      <div class="passo"><div class="num">2</div><div><b>Escolha o dia da entrega</b><p>O pedido é agendado para quando você estiver em casa.</p></div></div>
+      <div class="passo"><div class="num">3</div><div><b>Receba e confira</b><p>O entregador leva até a sua porta. Veja o produto na mão.</p></div></div>
+      <div class="passo"><div class="num">4</div><div><b>Pague na hora</b><p>Em dinheiro ou Pix, só depois de receber.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Vai servir em <em>você?</em></h2>
+    <p class="lead">Confira antes de pedir, é tamanho único.</p>
+    <div class="medidas">
+      <table>
+        <tr><td>Peso indicado</td><td>60 a 120 kg</td></tr>
+        <tr><td>Circunferência da perna</td><td>45 a 60 cm</td></tr>
+        <tr><td>Altura da peça</td><td>30 cm</td></tr>
+        <tr><td>Largura da peça</td><td>17 cm</td></tr>
+        <tr><td>Fechamento</td><td>Tiras de velcro</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Perguntas <em>frequentes</em></h2>
+    <details><summary>Preciso pagar alguma coisa antes?</summary><p>Não. O pagamento é feito somente quando o produto chega até você.</p></details>
+    <details><summary>Entregam na minha cidade?</summary><p>A entrega é feita nas regiões atendidas. Ao informar o seu CEP na próxima tela, o sistema avisa se a sua região é atendida.</p></details>
+    <details><summary>Posso escolher o dia da entrega?</summary><p>Sim. Você escolhe o dia disponível no momento do pedido.</p></details>
+    <details><summary>Como pago na entrega?</summary><p>Em dinheiro ou Pix, direto ao entregador, depois de conferir o produto.</p></details>
+    <details><summary>Serve em mim?</summary><p>É tamanho único, para pessoas de 60 a 120 kg e perna de 45 a 60 cm de circunferência.</p></details>
+    <details><summary>Substitui orientação médica?</summary><p>Não. É um produto de apoio. Em caso de lesão ou dor que não passa, procure um profissional de saúde.</p></details>
+  </section>
+
+  <div class="final">
+    <h2>Peça agora e <em>só pague</em> quando chegar</h2>
+    <p>Sem risco de pagar antes e não receber.</p>
+    <a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">QUERO O KIT COM 2<small>R$ 129,90 · pague na entrega</small></a>
+  </div>
+
+  <footer>
+    Imagens ilustrativas. Produto de apoio, não substitui avaliação médica.<br>
+    Venda e entrega operadas pela Logzz.
+  </footer>
+</main>
+
+<div class="fixo"><a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">PEDIR AGORA · PAGUE NA ENTREGA</a></div>
+
+<script>
+(function(){
+  // 1) foto real, se existir joelheira.jpg ao lado deste arquivo
+  var im=new Image(); im.alt='Joelheira ortopédica';
+  im.onload=function(){var s=document.getElementById('ilu'); s.replaceWith(im); var t=document.querySelector('.selo-ilu'); if(t)t.remove();};
+  im.src='joelheira.jpg';
+
+  // 2) repassa utm_* do anúncio para o checkout, o pedido já vem marcado na Logzz
+  var q=new URLSearchParams(location.search), keep=new URLSearchParams();
+  ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','utm_id','fbclid'].forEach(function(k){if(q.get(k))keep.set(k,q.get(k));});
+  document.querySelectorAll('a.cta').forEach(function(a){
+    var u=new URL(a.href); keep.forEach(function(v,k){u.searchParams.set(k,v);}); a.href=u.toString();
+    a.addEventListener('click',function(){
+      if(window.fbq){fbq('track','InitiateCheckout',{content_name:'Joelheira '+a.dataset.oferta+' un'});}
+    });
+  });
+  if(window.fbq){fbq('track','ViewContent',{content_name:'Joelheira Ortopedica'});}
+})();
+</script>
+</body>
+</html>
