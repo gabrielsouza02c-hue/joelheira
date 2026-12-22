@@ -14,7 +14,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5;padding-bottom:92px;-webkit-font-smoothing:antialiased}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5;padding-bottom:104px;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .wrap{max-width:540px;margin:0 auto;padding:0 18px}
 
@@ -52,6 +52,16 @@ h1 em{font-style:normal;color:var(--neon)}
 .btn.sec{background:transparent;color:var(--neon);border:2px solid var(--neon);box-shadow:none}
 .btn.sec:after{display:none}
 
+.duplo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.duplo .btn{font-size:16px;padding:16px 8px}
+.duplo .btn:last-child{background:linear-gradient(180deg,var(--ouro),#f5b800);color:#3b2a00;box-shadow:0 10px 26px rgba(255,210,63,.3),inset 0 -3px 0 rgba(0,0,0,.18)}
+.nota{text-align:center;color:var(--mut);font-size:13px;margin-top:8px}
+.eco{background:rgba(255,210,63,.12);border:1px dashed var(--ouro);color:var(--ouro);border-radius:12px;padding:10px 12px;text-align:center;font-weight:800;font-size:14px;margin:0 0 14px}
+.video{margin-top:14px;border-radius:18px;overflow:hidden;border:1px solid var(--linha);background:#000}
+.video video{display:block;width:100%;max-height:70vh;object-fit:contain}
+.cob{display:grid;gap:8px;margin-top:12px}
+.cob div{background:var(--card);border:1px solid var(--linha);border-radius:12px;padding:10px 12px;font-size:13.5px;color:var(--mut)}
+.cob b{color:var(--tx)}
 /* seções */
 section{padding:30px 0 6px}
 h2{font-size:26px;line-height:1.15;font-weight:900;letter-spacing:-.4px;margin-bottom:6px}
@@ -108,7 +118,9 @@ footer{font-size:11.5px;color:#7d8bad;text-align:center;padding:26px 6px 10px}
 
 /* barra fixa */
 .fixo{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,18,32,.94);backdrop-filter:blur(8px);border-top:1px solid var(--linha)}
-.fixo .btn{max-width:512px;margin:0 auto;padding:15px 12px;font-size:17px}
+.fixo .duplo{max-width:512px;margin:0 auto}
+.fixo .btn{padding:12px 6px;font-size:15px}
+.fixo .btn small{font-size:11px}
 </style>
 
 <!-- Meta Pixel: troque SEU_PIXEL_ID pelo mesmo ID cadastrado na Logzz (Produtos > Pixels) -->
@@ -153,7 +165,11 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
       <span class="selo-ilu">imagem ilustrativa</span>
     </div>
 
-    <a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">QUERO O KIT COM 2<small>Pague só quando receber</small></a>
+    <div class="duplo">
+      <a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">KIT COM 2<small>R$ 129,90</small></a>
+      <a class="btn cta" data-oferta="4" href="https://entrega.logzz.com.br/pay/memn82nm2/joelheira-orto-04-unidades">KIT COM 4<small>R$ 239,90 · economize R$ 19,90</small></a>
+    </div>
+    <p class="nota">Pague só quando receber</p>
 
     <div class="badges">
       <div class="badge"><span>💵</span>Pague na entrega</div>
@@ -178,12 +194,26 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
 
   <section id="kits">
     <h2>Escolha o seu <em>kit</em></h2>
-    <p class="lead">Quanto mais unidades, menor o preço de cada uma.</p>
+    <p class="lead">Quanto mais unidades, menor o preço de cada uma. Em todos você paga só na entrega.</p>
 
     <div class="ofertas">
       <div class="oferta top">
-        <span class="fita">⭐ MAIS PEDIDO</span>
-        <h3>Kit com 2 joelheiras</h3>
+        <span class="fita">💪 MELHOR ESCOLHA</span>
+        <h3>Kit com 4 joelheiras</h3>
+        <div class="qtd">🦵🦵🦵🦵</div>
+        <div class="preco"><sup>R$</sup>239<small style="font-size:22px">,90</small></div>
+        <div class="cada">Sai R$ 59,98 cada</div>
+        <div class="eco">2 kits de 2 custam R$ 259,80. O kit de 4 sai por R$ 239,90: você economiza R$ 19,90</div>
+        <ul class="lista">
+          <li>Ideal para a família ou para o casal que treina</li>
+          <li>Pague só quando receber</li>
+          <li>Entrega agendada</li>
+        </ul>
+        <a class="btn cta" data-oferta="4" href="https://entrega.logzz.com.br/pay/memn82nm2/joelheira-orto-04-unidades">PEDIR O KIT COM 4<small>Pague só na entrega</small></a>
+      </div>
+
+      <div class="oferta">
+        <h3>Kit com 2 joelheiras (um par)</h3>
         <div class="qtd">🦵🦵</div>
         <div class="preco"><sup>R$</sup>129<small style="font-size:22px">,90</small></div>
         <div class="cada">Sai R$ 64,95 cada</div>
@@ -194,20 +224,31 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
         </ul>
         <a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">PEDIR O KIT COM 2<small>Pague só na entrega</small></a>
       </div>
+    </div>
+  </section>
 
-      <div class="oferta">
-        <span class="fita" style="background:#8fb4ff;color:#0a1f4d">💪 MELHOR PREÇO POR UNIDADE</span>
-        <h3>Kit com 4 joelheiras</h3>
-        <div class="qtd">🦵🦵🦵🦵</div>
-        <div class="preco"><sup>R$</sup>239<small style="font-size:22px">,90</small></div>
-        <div class="cada">Sai R$ 59,98 cada</div>
-        <ul class="lista">
-          <li>Ideal para a família ou para o casal que treina</li>
-          <li>Pague só quando receber</li>
-          <li>Entrega agendada</li>
-        </ul>
-        <a class="btn cta sec" data-oferta="4" href="https://entrega.logzz.com.br/pay/memn82nm2/joelheira-orto-04-unidades">PEDIR O KIT COM 4</a>
-      </div>
+  <section>
+    <h2>Veja como <em>coloca</em></h2>
+    <p class="lead">Rápido de vestir e ajustar com as tiras.</p>
+    <div class="video"><video src="joelheira3.mp4" controls muted loop playsinline preload="none" poster="joelheira.jpg"></video></div>
+  </section>
+
+  <section>
+    <h2>Onde <em>entregamos</em></h2>
+    <p class="lead">Entrega agendada nestas regiões. Se a sua cidade estiver na lista, é só pedir.</p>
+    <div class="cob">
+      <div><b>São Paulo e região:</b> São Paulo, Guarulhos, Osasco, Santo André, São Bernardo, Barueri, Mogi das Cruzes e mais</div>
+      <div><b>Campinas e região:</b> Campinas, Sumaré, Hortolândia, Americana, Valinhos, Paulínia e mais</div>
+      <div><b>Rio de Janeiro:</b> Rio, Niterói, Duque de Caxias, Nova Iguaçu, São João de Meriti e mais</div>
+      <div><b>Belo Horizonte:</b> BH, Contagem, Betim, Nova Lima, Ibirité</div>
+      <div><b>Curitiba:</b> Curitiba, São José dos Pinhais, Pinhais, Colombo, Araucária e mais</div>
+      <div><b>Porto Alegre:</b> Porto Alegre, Canoas, Gravataí, São Leopoldo, Novo Hamburgo, Viamão e mais</div>
+      <div><b>Goiânia:</b> Goiânia, Aparecida de Goiânia, Anápolis, Trindade, Senador Canedo e mais</div>
+      <div><b>Salvador:</b> Salvador, Lauro de Freitas</div>
+      <div><b>Recife e João Pessoa:</b> Recife, Olinda, Jaboatão, Paulista, João Pessoa, Cabedelo e mais</div>
+      <div><b>Fortaleza:</b> Fortaleza, Caucaia, Maracanaú, Eusébio e mais</div>
+      <div><b>Vitória:</b> Vitória, Vila Velha, Serra, Cariacica, Guarapari</div>
+      <div><b>Manaus:</b> Manaus</div>
     </div>
   </section>
 
@@ -238,7 +279,7 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
   <section>
     <h2>Perguntas <em>frequentes</em></h2>
     <details><summary>Preciso pagar alguma coisa antes?</summary><p>Não. O pagamento é feito somente quando o produto chega até você.</p></details>
-    <details><summary>Entregam na minha cidade?</summary><p>A entrega é feita nas regiões atendidas. Ao informar o seu CEP na próxima tela, o sistema avisa se a sua região é atendida.</p></details>
+    <details><summary>Entregam na minha cidade?</summary><p>Entregamos nas regiões da lista acima. Ao informar o seu CEP na próxima tela, o sistema confirma se o seu endereço é atendido.</p></details>
     <details><summary>Posso escolher o dia da entrega?</summary><p>Sim. Você escolhe o dia disponível no momento do pedido.</p></details>
     <details><summary>Como pago na entrega?</summary><p>Em dinheiro ou Pix, direto ao entregador, depois de conferir o produto.</p></details>
     <details><summary>Serve em mim?</summary><p>É tamanho único, para pessoas de 60 a 120 kg e perna de 45 a 60 cm de circunferência.</p></details>
@@ -248,7 +289,7 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
   <div class="final">
     <h2>Peça agora e <em>só pague</em> quando chegar</h2>
     <p>Sem risco de pagar antes e não receber.</p>
-    <a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">QUERO O KIT COM 2<small>R$ 129,90 · pague na entrega</small></a>
+    <div class="duplo"><a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">KIT COM 2<small>R$ 129,90</small></a><a class="btn cta" data-oferta="4" href="https://entrega.logzz.com.br/pay/memn82nm2/joelheira-orto-04-unidades">KIT COM 4<small>R$ 239,90</small></a></div>
   </div>
 
   <footer>
@@ -257,7 +298,7 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
   </footer>
 </main>
 
-<div class="fixo"><a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">PEDIR AGORA · PAGUE NA ENTREGA</a></div>
+<div class="fixo"><div class="duplo"><a class="btn cta" data-oferta="2" href="https://entrega.logzz.com.br/pay/memn82nm2/2-unidades-joelheira">KIT 2 · R$ 129,90<small>pague na entrega</small></a><a class="btn cta" data-oferta="4" href="https://entrega.logzz.com.br/pay/memn82nm2/joelheira-orto-04-unidades">KIT 4 · R$ 239,90<small>economize R$ 19,90</small></a></div></div>
 
 <script>
 (function(){
@@ -276,6 +317,13 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
     });
   });
   if(window.fbq){fbq('track','ViewContent',{content_name:'Joelheira Ortopedica'});}
+  // 3) medir onde as pessoas desistem
+  var marcos={25:0,50:0,75:0,95:0};
+  addEventListener('scroll',function(){
+    var h=document.documentElement,p=Math.round((h.scrollTop+innerHeight)/h.scrollHeight*100);
+    Object.keys(marcos).forEach(function(m){if(!marcos[m]&&p>=m){marcos[m]=1;if(window.fbq)fbq('trackCustom','Rolagem'+m);}});
+  },{passive:true});
+  var v=document.querySelector('.video video'); if(v)v.addEventListener('play',function(){if(window.fbq)fbq('trackCustom','VideoPlay');},{once:true});
 })();
 </script>
 </body>
