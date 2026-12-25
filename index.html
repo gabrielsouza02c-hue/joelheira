@@ -139,7 +139,7 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
   <div class="wrap">
     <span class="pill"><i></i> Pagamento na entrega</span>
     <h1>Apoio e compressão para o seu joelho, <em>no treino e no dia a dia</em></h1>
-    <p class="sub">Você pede, escolhe o dia, <b>confere o produto</b> e só então paga. Sem pagar nada antes.</p>
+    <p class="sub">Você pede, escolhe o dia e <b>paga só ao entregador, na hora de receber</b>. Sem pagar nada antes.</p>
 
     <div class="palco" id="palco">
       <!-- ilustração (troca pela foto real se existir joelheira.jpg ao lado deste arquivo) -->
@@ -199,7 +199,7 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
 
     <div class="ofertas">
       <div class="oferta top">
-        <span class="fita">💪 MELHOR ESCOLHA</span>
+        <span class="fita">💪 MENOR PREÇO POR UNIDADE</span>
         <h3>Kit com 4 joelheiras</h3>
         <div class="qtd">🦵🦵🦵🦵</div>
         <div class="preco"><sup>R$</sup>239<small style="font-size:22px">,90</small></div>
@@ -229,12 +229,6 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
   </section>
 
   <section>
-    <h2>Veja como <em>coloca</em></h2>
-    <p class="lead">Rápido de vestir e ajustar com as tiras.</p>
-    <div class="video"><video src="joelheira3.mp4" controls muted loop playsinline preload="none" poster="joelheira.jpg"></video></div>
-  </section>
-
-  <section>
     <h2>Onde <em>entregamos</em></h2>
     <p class="lead">Entrega agendada nestas regiões. Se a sua cidade estiver na lista, é só pedir.</p>
     <div class="cob">
@@ -258,7 +252,7 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
     <div class="passos">
       <div class="passo"><div class="num">1</div><div><b>Escolha o kit</b><p>Preencha nome, endereço e telefone. Leva 1 minuto.</p></div></div>
       <div class="passo"><div class="num">2</div><div><b>Escolha o dia da entrega</b><p>O pedido é agendado para quando você estiver em casa.</p></div></div>
-      <div class="passo"><div class="num">3</div><div><b>Receba e confira</b><p>O entregador leva até a sua porta. Veja o produto na mão.</p></div></div>
+      <div class="passo"><div class="num">3</div><div><b>Receba em casa</b><p>O entregador leva até a sua porta no dia marcado.</p></div></div>
       <div class="passo"><div class="num">4</div><div><b>Pague na hora</b><p>Pix, dinheiro, débito ou crédito em até 12x* na maquininha, só depois de receber.</p></div></div>
     </div>
   </section>
@@ -282,7 +276,7 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
     <details><summary>Preciso pagar alguma coisa antes?</summary><p>Não. O pagamento é feito somente quando o produto chega até você.</p></details>
     <details><summary>Entregam na minha cidade?</summary><p>Entregamos nas regiões da lista acima. Ao informar o seu CEP na próxima tela, o sistema confirma se o seu endereço é atendido.</p></details>
     <details><summary>Posso escolher o dia da entrega?</summary><p>Sim. Você escolhe o dia disponível no momento do pedido.</p></details>
-    <details><summary>Como pago na entrega?</summary><p>Direto ao entregador, depois de conferir o produto: Pix, dinheiro, débito ou crédito em até 12x na maquininha (parcelado tem juros).</p></details>
+    <details><summary>Como pago na entrega?</summary><p>Direto ao entregador, no momento da entrega: Pix, dinheiro, débito ou crédito em até 12x na maquininha (parcelado tem juros).</p></details>
     <details><summary>Serve em mim?</summary><p>É tamanho único, para pessoas de 60 a 120 kg e perna de 45 a 60 cm de circunferência.</p></details>
     <details><summary>Substitui orientação médica?</summary><p>Não. É um produto de apoio. Em caso de lesão ou dor que não passa, procure um profissional de saúde.</p></details>
   </section>
@@ -315,7 +309,7 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
   document.querySelectorAll('a.cta').forEach(function(a){
     var u=new URL(a.href); keep.forEach(function(v,k){u.searchParams.set(k,v);}); a.href=u.toString();
     a.addEventListener('click',function(){
-      if(window.fbq){fbq('track','InitiateCheckout',{content_name:'Joelheira '+a.dataset.oferta+' un'});}
+      if(window.fbq){fbq('trackCustom','CliqueKit',{content_name:'Joelheira '+a.dataset.oferta+' un'});}
     });
   });
   if(window.fbq){fbq('track','ViewContent',{content_name:'Joelheira Ortopedica'});}
@@ -325,7 +319,6 @@ fbq('init',PIXEL_ID);fbq('track','PageView');
     var h=document.documentElement,p=Math.round((h.scrollTop+innerHeight)/h.scrollHeight*100);
     Object.keys(marcos).forEach(function(m){if(!marcos[m]&&p>=m){marcos[m]=1;if(window.fbq)fbq('trackCustom','Rolagem'+m);}});
   },{passive:true});
-  var v=document.querySelector('.video video'); if(v)v.addEventListener('play',function(){if(window.fbq)fbq('trackCustom','VideoPlay');},{once:true});
 })();
 </script>
 </body>
